@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Rohan Varma
 
-<!--
-**ROHANVARMAA/ROHANVARMAA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an Information Sciences and Data Science undergraduate at the University of Illinois Urbana-Champaign. I'm interested in applied machine learning, AI, and using data to build practical solutions.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it explores |
+| --- | --- |
+| [Spotify Music Intelligence Dashboard](https://github.com/ROHANVARMAA/spotify-music-intelligence-dashboard) | Interactive music analytics and popularity prediction using Python, Streamlit, and random forest regression. |
+| [Rating Bias Across Popularity](https://github.com/ROHANVARMAA/is310-coding-assignments/tree/main/pandas-eda) | Exploratory analysis of Goodreads ratings and bestseller popularity using pandas and Altair. |
+| [Personal Portfolio](https://rohanvarmaa.github.io/) | My background, skills, and resume. |
+
+## Technical skills
+
+- **Programming:** Python, SQL, Java, C++
+- **Data science:** pandas, NumPy, scikit-learn, Jupyter
+- **Visualization:** Matplotlib, Seaborn, Plotly, Tableau, Power BI
+- **Tools:** Streamlit, Git, GitHub
+
+## Interests
+
+Applied AI and ML, natural language processing, predictive modeling, and data visualization. Outside of tech, I enjoy playing and watching basketball.
+
+[Visit my portfolio](https://rohanvarmaa.github.io/)
