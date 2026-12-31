@@ -6,7 +6,7 @@ I'm an Information Sciences and Data Science undergraduate at the University of 
 
 | Project | What it explores |
 | --- | --- |
-| [Spotify Music Intelligence Dashboard](https://github.com/ROHANVARMAA/spotify-music-intelligence-dashboard) | Interactive music analytics and popularity prediction using Python, Streamlit, and random forest regression. |
+| [Music Intelligence Lab](https://rohan-music-intelligence.streamlit.app/) · [Code](https://github.com/ROHANVARMAA/spotify-music-intelligence-dashboard) | Interactive FMA music analytics, artist-disjoint regression evaluation, content-based retrieval, and NLP using Python and Streamlit. |
 | [Rating Bias Across Popularity](https://github.com/ROHANVARMAA/is310-coding-assignments/tree/main/pandas-eda) | Exploratory analysis of Goodreads ratings and bestseller popularity using pandas and Altair. |
 | [Personal Portfolio](https://rohanvarmaa.github.io/) | My background, skills, and resume. |
 
